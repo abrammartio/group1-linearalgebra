@@ -14,7 +14,7 @@ try:
 except ImportError:
     HAS_PLOTLY = False
 
-st.set_page_config(page_title="Group 1 Linear Algebra", page_icon="📐", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="Morph - Group 1", page_icon="📐", layout="wide", initial_sidebar_state="collapsed")
 
 LATTE, SANGRIA, CORN = "#F3EFE5", "#075B45", "#C6A04A"  
 INK, BLUE, GREEN, GOLD = "#252C29", "#8B1E2D", "#C6A04A", "#252C29"
@@ -279,7 +279,7 @@ table {border-collapse:collapse;}
 
 NAV_HTML = (
     '<nav class="topnav" aria-label="Main navigation">'
-    '<a class="brand" href="#home">Group 1<span> · Linear Algebra</span></a>'
+    '<a class="brand" href="#home">Morph<span> · Linear Algebra</span></a>'
     '<div class="links"><a href="#home">Home</a><a href="#about">About</a>'
     '<a href="#modules">Modules</a><a href="#team">Our Team</a></div></nav>')
 
